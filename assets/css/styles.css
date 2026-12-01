@@ -484,3 +484,25 @@ h1 { font-size: 1.6rem; line-height: 1.2; }  /* Keep your existing scale */
   }
   .member img { width: 96px; height: 96px; border-radius: 10px; }
 }
+
+/* Email — typewriter style */
+.hero .email {
+  margin: 0 0 16px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.hero .email a,
+.hero .email a:visited,
+.hero .email a:hover,
+.hero .email a:active {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+  border: none;
+  background: none;
+}
